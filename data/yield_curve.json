@@ -44,89 +44,89 @@
     ]
   },
   "as_of": {
-    "fetched_at": "2026-11-28T04:43:36Z",
-    "last_observation": "2026-11-25",
-    "period_label": "25 Nov 2026",
+    "fetched_at": "2026-12-01T11:44:08Z",
+    "last_observation": "2026-11-27",
+    "period_label": "27 Nov 2026",
     "first_observation": "1962-01-02",
-    "observation_count": 16210,
-    "due_by": "2026-11-30",
+    "observation_count": 16211,
+    "due_by": "2026-12-01",
     "series": {
       "1mo": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "2001-07-31",
-        "observation_count": 6332
+        "observation_count": 6333
       },
       "3mo": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1981-09-01",
-        "observation_count": 11308
+        "observation_count": 11309
       },
       "6mo": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1981-09-01",
-        "observation_count": 11308
+        "observation_count": 11309
       },
       "1yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1962-01-02",
-        "observation_count": 16210
+        "observation_count": 16211
       },
       "2yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1976-06-01",
-        "observation_count": 12618
+        "observation_count": 12619
       },
       "3yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1962-01-02",
-        "observation_count": 16210
+        "observation_count": 16211
       },
       "5yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1962-01-02",
-        "observation_count": 16210
+        "observation_count": 16211
       },
       "7yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1969-07-01",
-        "observation_count": 14340
+        "observation_count": 14341
       },
       "10yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1962-01-02",
-        "observation_count": 16210
+        "observation_count": 16211
       },
       "20yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1962-01-02",
-        "observation_count": 14521
+        "observation_count": 14522
       },
       "30yr": {
-        "last_observation": "2026-11-25",
-        "period_label": "25 Nov 2026",
-        "due_by": "2026-11-30",
+        "last_observation": "2026-11-27",
+        "period_label": "27 Nov 2026",
+        "due_by": "2026-12-01",
         "first_observation": "1977-02-15",
-        "observation_count": 12440
+        "observation_count": 12441
       }
     }
   },
@@ -180283,6 +180283,19 @@
       "10yr": 4.85,
       "20yr": 5.28,
       "30yr": 5.24
+    },
+    "2026-11-27": {
+      "1mo": 4.27,
+      "3mo": 4.35,
+      "6mo": 4.46,
+      "1yr": 4.61,
+      "2yr": 4.69,
+      "3yr": 4.72,
+      "5yr": 4.74,
+      "7yr": 4.82,
+      "10yr": 4.94,
+      "20yr": 5.36,
+      "30yr": 5.33
     }
   }
 }
